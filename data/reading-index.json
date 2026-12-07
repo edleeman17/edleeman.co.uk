@@ -1,6 +1,23 @@
 {
-  "last_updated": "2026-12-07T21:57:17Z",
+  "last_updated": "2026-12-07T22:00:12Z",
   "books": [
+    {
+      "slug": "bodies",
+      "title": "Bodies",
+      "author": "D. H. Parish, Kevin Kortum",
+      "cover": "",
+      "pages": "",
+      "goodreads_url": "",
+      "goodreads_id": "",
+      "shelf": "tbr",
+      "rating": 0,
+      "favourite": false,
+      "date_read": "",
+      "date_started": "",
+      "date_added": "2026-12-07T22:00:11Z",
+      "review": "",
+      "syndication": []
+    },
     {
       "slug": "north-woods",
       "title": "North Woods",
